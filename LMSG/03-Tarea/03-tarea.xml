@@ -1,0 +1,19 @@
+<!-- herrata de escritura: <?xmlversion=”1.0″ encoding=”uft-8″?> -> "xmlversion=”1.0″" esta junto
+    tendría que estar separadov -> xml version=”1.0″ -->
+<?xml version=”1.0″ encoding=”uft-8″?>
+<!DOCTYPE productos [
+    <!ELEMENT productos  (articulo*)>
+    <!ELEMENT articulo   (nombre, precio)>
+        <!ELEMENT nombre (#PCDATA)>
+        <!ELEMENT precio (#PCDATA)>
+]>
+<productos>
+    <articulo>
+        <nombre>Refresco 1LT</nombre>
+        <precio>1.25</precio>
+    </articulo>
+    <articulo>
+        <nombre>Agua 1LT</nombre>
+        <precio>0.85</precio>
+    </articulo>
+</productos>
